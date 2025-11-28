@@ -1,0 +1,58 @@
+.presentation{
+    display: flex;
+    text-align: center;
+    justify-content: row;
+    width: 50%;
+    align-items: flex-start;
+    margin: auto;
+    border-right: solid  1px #696484;
+    border-bottom: solid  1px #696484 ;
+}
+.presentation h1 {
+    margin-bottom: 15px;
+}
+.presentation div {
+    padding-right: 80px;
+}
+.projets-JNJ{
+  background-color: white;
+}
+.projets-JNJ h2{
+   /* color: ;*/
+   font-size: 2em;
+    margin: 60px  ;
+    text-align: center;
+}
+.glob{
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-template-rows: 300px 300px 300px;
+    gap: 20px;
+}
+.glob img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 10px 10px 10px;
+    object-fit: cover;
+}
+.JNJ{
+    position: relative;
+}
+.Voir{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+}
+.JNJ:hover .Voir{
+    display: flex;
+}
+
